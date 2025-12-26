@@ -1,0 +1,536 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+    <title>Shopping Cart - Bayya Bitcoin Crypto Currency Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon.png">
+
+    <!-- Template CSS Files -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/select2.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/skins/orange.css">
+
+    <!-- Live Style Switcher - demo only -->
+    <link rel="alternate stylesheet" type="text/css" title="orange" href="css/skins/orange.css" />
+    <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css" />
+    <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css" />
+    <link rel="stylesheet" type="text/css" href="css/styleswitcher.css" />
+
+    <!-- Template JS Files -->
+    <script src="js/modernizr.js"></script>
+
+</head>
+
+<body>
+    
+   
+    <div class="wrapper">
+        <header class="header">
+            <div class="container">
+                <div class="row">
+                   
+                </div>
+            </div>
+            <!-- Navigation Menu Starts -->
+            <nav class="site-navigation navigation" id="site-navigation">
+                <div class="container">
+                    <div class="site-nav-inner">
+					
+                        <!-- Logo For ONLY Mobile display Starts -->
+                        <a class="logo-mobile" href="index-2.html">
+							<img id="logo-mobile" class="img-responsive" src="images/frexalogo.png" alt="">
+						</a>
+                       
+                        <!-- Logo For ONLY Mobile display Ends -->
+                        <!-- Toggle Icon for Mobile Starts -->
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+							<span class="sr-only">Toggle navigation</span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+						</button>
+                        <!-- Toggle Icon for Mobile Ends -->
+                        <div class="collapse navbar-collapse navbar-responsive-collapse">
+						
+                            <!-- Main Menu Starts -->
+                            <ul class="nav navbar-nav">
+							  <a href="index.html" class="navbar-brand">
+							<img id="logo" class="img-responsive hidden-xs" src="images/frexalogo.png" style="width:90px;" alt="logo"/>
+						</a>
+                                <li><a href="index.html" class="text-white">Properties</a></li>
+								 <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Earn <i class="fa fa-angle-down"></i></a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <li><a href="blog-right-sidebar.html">Right Sidebar</a></li>
+                                        <li><a href="blog-left-sidebar.html">Left Sidebar</a></li>
+										<li><a href="blog-grid-no-sidebar.html">Grid No Sidebar</a></li>
+                                        <li><a href="blog-post.html">Single Post</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="BookOrder.html">Order Book</a></li>
+                                <li class="active"><a href="MyPortfolio.html">My Portfolio</a></li>
+                                 <li><a href="SearchEngine.html">Search</a></li>
+                               
+                                
+								<li><a href="login.html">Login</a></li>
+								<li><a href="register.html">Register</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+								<li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">pages <i class="fa fa-angle-down"></i></a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <li><a href="register.html">Register page</a></li>
+                                        <li><a href="login.html">Login page</a></li>
+										<li><a href="shopping-cart.html">Shopping cart</a></li>
+                                        <li><a href="shopping-checkout.html">shopping checkout</a></li>
+                                        <li><a href="faq.html">FAQ page</a></li>
+                                        <li><a href="404.html">404 Page</a></li>
+										<li><a href="503.html">Server Error Page</a></li>
+                                        <li><a href="terms-of-services.html">Terms of Services</a></li>
+										<li><a href="coming-soon.html">Coming Soon</a></li>
+                                    </ul>
+                                </li>
+								
+								<!-- Cart Icon Starts -->
+								<li class="cart"><a href="shopping-cart.html"><i class="fa fa-shopping-cart"></i></a></li>
+								<!-- Cart Icon Starts -->
+                                <!-- Search Icon Starts -->
+                                <li class="search"><button class="fa fa-search"></button></li>
+								 <!-- <li class="sign-in"><a href="login.html" class="btn btn-primary"><i class="fa fa-user"></i> sign in</a></li> -->
+                            <!-- <li class="sign-up"><a href="register.html" class="btn btn-primary"><i class="fa fa-user-plus"></i> register</a></li> -->
+                                <!-- Search Icon Ends -->
+                            </ul>
+                            <!-- Main Menu Ends -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Search Input Starts -->
+                <div class="site-search">
+                    <div class="container">
+                        <input type="text" placeholder="type your keyword and hit enter ...">
+                        <span class="close">×</span>
+                    </div>
+                </div>
+                <!-- Search Input Ends -->
+            </nav>
+            <!-- Navigation Menu Ends -->
+        </header>
+      
+        <section class="shop-cart">
+            <!--Start section-->
+            <div class="container">
+                <div class="row">
+				<h2 class="text-center">Step 4: Buy, Sell & Manage</h2><br/>
+					<!-- Purchased Products Starts -->
+                    <div class="col-xs-12 table-responsive">
+                        <table class="table order text-center">
+                            <colgroup>
+                                <col class="col-xs-2">
+                                <col class="col-xs-2 col-sm-2">
+                                <col class="col-xs-2">
+                                <col class="col-xs-1 col-sm-2">
+                                <col class="col-xs-2 col-sm-2">
+                            </colgroup>
+                            <thead>
+                                <tr>
+								<th>#</th>
+                                    <th>Address Token</th>
+                                    <th>Tokens</th>
+                                    <th>US Amount</th>
+                                    <th>Earn</th>
+                                    <th>NOI/YR</th>
+									 <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+								<td class="text-left">1</td>
+                                    <td class="text-left">123 ABC Dr</td>
+									<td class="text-left"><span class="">10,000.00</span></td>
+									<td class="text-left"><span class="">$10,000.00</span></td>
+									<td class="text-left"><span class="">7.00%</span></td>
+									<td class="text-left"><span class="">$700.00</span></td>
+									<td class="text-left">
+									<div class="price">
+                                              <div class="" style="margin-bottom:5px">
+											  <div class="">
+												<div class="">	
+												<a href="#buysell" data-toggle="modal" data-target="#buysell"  class="btn btn-green btn-flat" >Buy</a>
+												</div>
+												<div class="">
+												<a href="#buysell" data-toggle="modal" data-target="#buysell" class="btn btn-red btn-flat">Sell</a></div>
+												</div>
+													</div>
+                                            </div>
+									</td>
+                                </tr>
+								<tr>
+								<td class="text-left">2</td>
+								<td class="text-left">465 XYZ circle</td>
+								<td class="text-left"><span class="">5,000.00</span></td>
+								<td class="text-left"><span class="">$5,000.00</span></td>
+								<td class="text-left"><span class="">8.00%</span></td>
+								<td class="text-left"><span class="">$400.00</span></td>
+								<td class="text-left">
+								<div class="price">
+                                              <div class="" style="margin-bottom:5px">
+											  <div class="">
+												<div class="">	
+												<a href="#buysell" data-toggle="modal" data-target="#buysell"  class="btn btn-green btn-flat" >Buy</a>
+												</div>
+												<div class="">
+												<a href="#buysell" data-toggle="modal" data-target="#buysell" class="btn btn-red btn-flat">Sell</a></div>
+												</div>
+													</div>
+                                            </div></td>
+								</tr>
+								<tr>
+								<td class="text-left">3</td>
+								<td class="text-left">789 EFG CT</span></td>
+								<td class="text-left"><span class="">15,000.00</td>
+								<td class="text-left"><span class="">$15,000.00</span></td>
+								<td class="text-left"><span class="">8.00%</span></td>
+								<td class="text-left"><span class="">$1,200.00</span></td>
+								<td class="text-left">
+								<div class="price">
+                                              <div class="" style="margin-bottom:5px">
+											  <div class="">
+												<div class="">	
+												<a href="#buysell" data-toggle="modal" data-target="#buysell"  class="btn btn-green btn-flat" >Buy</a>
+												</div>
+												<div class="">
+												<a href="#buysell" data-toggle="modal" data-target="#buysell" class="btn btn-red btn-flat">Sell</a></div>
+												</div>
+													</div>
+                                            </div>
+								</td>
+								</tr>
+								<tr>
+								<td class="text-left">4</td>
+								<td class="text-left"><span class="price">Total</span></td>
+								<td class="text-left"><span class="">30,000.00</span></td>
+								<td class="text-left"><span class="">$30,000.00</span></td>
+								<td class="text-left"><span class="">7.69%</span></td>
+								<td class="text-left"><span class="">$2,300.00</span></td>
+								<td class="text-left">
+								<div class="price">
+                                              <div class="" style="margin-bottom:5px">
+											  <div class="">
+												<div class="">	
+												<a href="#buysell" data-toggle="modal" data-target="#buysell"  class="btn btn-green btn-flat" >Buy</a>
+												</div>
+												<div class="">
+												<a href="#buysell" data-toggle="modal" data-target="#buysell" class="btn btn-red btn-flat">Sell</a></div>
+												</div>
+													</div>
+                                            </div></td>
+								</tr>
+                            </tbody>
+                        </table>
+                    </div>
+					<!-- Purchased Products Ends -->
+					<!-- Coupon Input Starts -->
+                    <div class="col-xs-12 col-sm-7 text-center">
+                        <form>
+                            <div>
+                               
+                                <button type="submit" class="btn btn-primary btn-coupon">Buy or Sell</button>
+								 <input type="text" placeholder="View Property" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+					<!-- Coupon Input Ends -->
+					<!-- Update Cart Starts -->
+                    <div class="col-xs-12 col-sm-5 text-center"><a href="#" class="btn btn-primary pull-right btn-update-cart">Upload Property</a></div>
+					<!-- Update Cart Ends -->
+					
+                </div>
+            </div>
+        </section>
+		  <div id="buysell" class="modal fade" role="dialog"  tabindex="-1" aria-labelledby="modalLabel">
+		
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title"><img src="images/2.jpg" class="img-responsive"/></h4>
+      </div>
+      <div class="modal-body">
+	 
+	  <div class="row">
+	  <div class="col-md-12">
+	  <h4>Buy or Sell your property Now</h4>
+	  	<table class="table table-bordered text-size-12 margin-bottom-0">
+												<thead>
+													  <tr>
+														<th>Bid</th>
+														<th>Last Price</th>
+														<th>Ask</th>
+													</tr>
+												</thead>
+												<tbody>
+													<tr>
+														<td>
+														<div class="color-black">
+																$1,200
+																</div>
+														</td>
+														<td>
+														<div class="color-black">
+																$1,275
+																</div>
+														</td>
+														<td>
+														<div class="color-black">
+															$1,350
+															</div>
+														</td>
+													</tr>
+												</tbody>
+												<thead>
+													  <tr>
+														<th>Qty</th>
+														<th>Price</th>
+														<th>Pair</th>
+													</tr>
+												</thead>
+												<tbody>
+													<tr>
+														<td>
+															<div class="form-group">
+																<input class="form-control" name="qty" id="qty" placeholder="Quantity" type="text" required="">
+															</div>
+														</td>
+														<td>
+															<div class="form-group">
+																<input class="form-control" name="price" id="price" placeholder="Price" type="text" required="">
+															</div>
+														</td>
+														<td>
+															<div class="form-group">
+																<select id="cars"  class="form-control" placeholder="Pair">
+																  <option value="A">Value A</option>
+																  <option value="B">Value B</option>
+																  <option value="C">Value C</option>
+																  <option value="D">Value D</option>
+																</select>
+															</div>
+														</td>
+													</tr>
+												</tbody>
+											</table>
+											<div class="row">
+											<div class="col-md-4 col-centered">
+                            <div class="form__group radio-BH">
+                                <div class="input__group">
+                                    <div class="">
+                                        <div class="checkbox">
+                                                <label>
+                                                    <input checked="" class="option-input radio" id="userTypeBH" name="userTypeBH" type="radio" value="Buy">
+                                                    <span class="spanSize">Buy </span>
+                                                </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <input type="hidden" name="SearchDocs" id="SearchDocs">
+                            <input type="hidden" name="SearchRadio" id="SearchRadio" value="Booter">
+                            <div class="form__group radio-BH">
+                                <div class="input__group">
+                                    <div class="">
+                                        <div class="checkbox">
+                                            <label>
+                                                <input class="option-input radio" id="userTypeBH" name="userTypeBH" type="radio" value="Sell">
+                                                <span class="spanSize"> Sell </span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+							<a href="#"  class="btn btn-green">Place Order</a>
+							</div>
+                        </div>
+						
+	  </div>
+	  
+	  </div>
+	  </div>
+	  </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+
+  </div>
+		
+		<!-- Section Shopping Cart Ends -->
+        <!-- Call To Action Section Starts -->
+        <section class="call-action-all">
+			<div class="call-action-all-overlay">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12">
+							<!-- Call To Action Text Starts -->
+							<div class="action-text">
+								<h2>Get Started Today With Bitcoin</h2>
+								<p class="lead">Open account for free and start trading Bitcoins!</p>
+							</div>
+							<!-- Call To Action Text Ends -->
+							<!-- Call To Action Button Starts -->
+							<p class="action-btn"><a class="btn btn-primary" href="register.html">Register Now</a></p>
+							<!-- Call To Action Button Ends -->
+						</div>
+					</div>
+				</div>
+			</div>
+        </section>
+        <!-- Call To Action Section Ends -->
+        <!-- Footer Starts -->
+        <footer class="footer">
+            <!-- Footer Top Area Starts -->
+            <div class="top-footer">
+                <div class="container">
+                    <div class="row">
+                        <!-- Footer Widget Starts -->
+                        <div class="col-sm-4 col-md-2">
+                            <h4>Our Company</h4>
+                            <div class="menu">
+                                <ul>
+                                    <li><a href="index-2.html">Home</a></li>
+                                    <li><a href="about.html">About</a></li>
+                                    <li><a href="services.html">Services</a></li>
+                                    <li><a href="pricing.html">Pricing</a></li>
+                                    <li><a href="blog-right-sidebar.html">Blog</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Footer Widget Ends -->
+                        <!-- Footer Widget Starts -->
+                        <div class="col-sm-4 col-md-2">
+                            <h4>Help & Support</h4>
+                            <div class="menu">
+                                <ul>
+                                    <li><a href="faq.html">FAQ</a></li>
+                                    <li><a href="terms-of-services.html">Terms of Services</a></li>
+                                    <li><a href="404.html">404</a></li>
+                                    <li><a href="register.html">Register</a></li>
+                                    <li><a href="login.html">Login</a></li>
+                                    <li><a href="coming-soon.html">Coming Soon</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Footer Widget Ends -->
+                        <!-- Footer Widget Starts -->
+                        <div class="col-sm-4 col-md-3">
+                            <h4>Contact Us </h4>
+                            <div class="contacts">
+                                <div>
+                                    <span>contact@website.com</span>
+                                </div>
+                                <div>
+                                    <span>00216 21 184 010</span>
+                                </div>
+                                <div>
+                                    <span>London, England</span>
+                                </div>
+                                <div>
+                                    <span>mon-sat 08am &#x21FE; 05pm</span>
+                                </div>
+                            </div>
+                            <!-- Social Media Profiles Starts -->
+                            <div class="social-footer">
+                                <ul>
+                                    <li><a href="#" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                            <!-- Social Media Profiles Ends -->
+                        </div>
+                        <!-- Footer Widget Ends -->
+                        <!-- Footer Widget Starts -->
+                        <div class="col-sm-12 col-md-5">
+                            <!-- Facts Starts -->
+                            <div class="facts-footer">
+                                <div>
+                                    <h5>$198.76B</h5>
+                                    <span>Market cap</span>
+                                </div>
+                                <div>
+                                    <h5>243K</h5>
+                                    <span>daily transactions</span>
+                                </div>
+                                <div>
+                                    <h5>369K</h5>
+                                    <span>active accounts</span>
+                                </div>
+                                <div>
+                                    <h5>127</h5>
+                                    <span>supported countries</span>
+                                </div>
+                            </div>
+                            <!-- Facts Ends -->
+                            <hr>
+                            <!-- Supported Payment Cards Logo Starts -->
+                            <div class="payment-logos">
+                                <h4 class="payment-title">supported payment methods</h4>
+                                <img src="images/icons/payment/american-express.png" alt="american-express">
+                                <img src="images/icons/payment/mastercard.png" alt="mastercard">
+                                <img src="images/icons/payment/visa.png" alt="visa">
+                                <img src="images/icons/payment/paypal.png" alt="paypal">
+                                <img class="last" src="images/icons/payment/maestro.png" alt="maestro">
+                            </div>
+                            <!-- Supported Payment Cards Logo Ends -->
+                        </div>
+                        <!-- Footer Widget Ends -->
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Top Area Ends -->
+            <!-- Footer Bottom Area Starts -->
+            <div class="bottom-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <!-- Copyright Text Starts -->
+                            <p class="text-center"><a href="#" target="_blank">Templates Hub</a></p>
+                            <!-- Copyright Text Ends -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Bottom Area Ends -->
+        </footer>
+        <!-- Footer Ends -->
+        <!-- Back To Top Starts  -->
+        <a href="#" id="back-to-top" class="back-to-top fa fa-arrow-up"></a>
+        <!-- Back To Top Ends  -->
+
+        <!-- Template JS Files -->
+        <script src="js/jquery-2.2.4.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/select2.min.js"></script>
+        <script src="js/jquery.magnific-popup.min.js"></script>
+        <script src="js/custom.js"></script>
+
+        <!-- Live Style Switcher JS File - only demo -->
+        <script src="js/styleswitcher.js"></script>
+
+    </div>
+    <!-- Wrapper Ends -->
+</body>
+
+
+</html>
